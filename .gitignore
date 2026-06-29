@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+*.env
+
+# Database and uploads
+backend/data/daple.db
+backend/data/uploads/
+backend/data/extracted/
+
+# System
+.DS_Store
+
+# Logs
+*.log
